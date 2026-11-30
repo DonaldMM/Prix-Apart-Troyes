@@ -43,4 +43,4 @@ Le modèle se trompe d'environ 20 % en médiane. Il ne connaît ni l'état de l'
 
 Données : DVF géolocalisées, DGFiP / Etalab, Licence Ouverte.
 
-Donald MOBARA MOUIGOUM, étudiant ingénieur à l'ESIGELEC.
+Donald MOBARA MOUIGOUM, étudiant ingénieur à l'EPF Troyes.
